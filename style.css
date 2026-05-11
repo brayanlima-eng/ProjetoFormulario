@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary-green: #4cd137;
+    --primary-red: #e84118;
+    --bg-black: #000000;
+    --card-dark: #121212;
+    --text-main: #ffffff;
+    --text-muted: #a4b0be;
+    --border-color: #2f3640;
+    --radius-lg: 20px;
+    --radius-sm: 10px;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-black);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.logo-box {
+    display: grid;
+    grid-template-columns: repeat(3, 10px);
+    gap: 3px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+}
+
+.green { background-color: var(--primary-green); }
+.red { background-color: var(--primary-red); }
+#idFormulario {
+    max-width: 750px;
+    margin: 0 auto;
+    background: var(--card-dark);
+    padding: 40px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+    color: var(--text-main);
+    letter-spacing: -0.5px;
+}
+fieldset {
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: var(--radius-lg);
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 15px;
+    color: var(--primary-green);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-size: 1rem;
+    background-color: #1a1a1a;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    background-color: #252525;
+    box-shadow: 0 0 0 4px rgba(76, 209, 55, 0.15);
+}
+input[type="radio"], input[type="checkbox"] {
+    accent-color: var(--primary-green);
+    transform: scale(1.2);
+    cursor: pointer;
+    margin-right: 8px;
+}
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    background-color: var(--primary-green);
+    color: #000;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #58ff45;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(76, 209, 55, 0.3);
+}
+::placeholder {
+    color: #57606f;
+}
+@media (max-width: 600px) {
+    body { padding: 20px 15px; }
+    #idFormulario { padding: 25px 20px; }
+    header h1 { font-size: 1.3rem; }
+}
